@@ -47,7 +47,7 @@ export class App {
   workshops: Workshop[] = [ 
     { 
   id: 1, 
-  name: 'צילום מתחילות',
+  name: 'צילום למתחילות',
    category: 'art',
    date: '2027-01-15',
    maxParticipants: 20,
